@@ -11,6 +11,7 @@ import FAQ from "@/components/sections/FAQ";
 import CTABanner from "@/components/sections/CTABanner";
 import Blog from "@/components/sections/Blog";
 import Footer from "@/components/sections/Footer";
+import { Analytics } from '@vercel/analytics/next';
 
 export default function Home() {
   return (
@@ -28,6 +29,7 @@ export default function Home() {
       <CTABanner />
       <Blog />
       <Footer />
+      <Analytics />
     </main>
   );
 }
